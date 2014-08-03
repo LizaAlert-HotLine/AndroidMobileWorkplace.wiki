@@ -2,9 +2,9 @@
 
 Для работы в Eclipse шаги могут быть такими:
 
-1. Сделать [fork](https://help.github.com/articles/fork-a-repo) репозитория. 
+1- Сделать [fork](https://help.github.com/articles/fork-a-repo) репозитория. 
 
-2. Сделать [clone](https://help.github.com/articles/fetching-a-remote) репозитория на рабочую машину. 
+ 2. Сделать [clone](https://help.github.com/articles/fetching-a-remote) репозитория на рабочую машину. 
 
 3. Запустить Eclipse, при необходимости выбрать workspace. 
 
