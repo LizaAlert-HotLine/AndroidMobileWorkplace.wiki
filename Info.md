@@ -11,7 +11,8 @@
 * Отправка в таблицу GDocs
     * https://developers.google.com/drive/android/intro
     * https://developer.android.com/reference/com/google/android/gms/drive/package-summary.html
-
+* Отправка сообщения в VK
+    * https://vk.com/dev/android_sdk
 
 # iOS
 
@@ -29,3 +30,5 @@
     * http://stackoverflow.com/a/59200/295029
 * Отправка в таблицу GDocs
     * https://developers.google.com/drive/ios/intro
+* Отправка сообщения в VK
+    * https://vk.com/dev/ios_sdk
