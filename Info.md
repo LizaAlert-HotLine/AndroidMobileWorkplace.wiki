@@ -18,3 +18,6 @@
 * Форум LizaAlert
     * с форумом сложнее. Он реализован на движке phpBB. SDK для работы с ним не было и не предвидится.
     * можно попробовать использовать их API https://wiki.phpbb.com/REST_API
+* Отправка SMS
+    * http://blog.mugunthkumar.com/coding/iphone-tutorial-how-to-send-in-app-sms/
+    * http://stackoverflow.com/a/59200/295029
