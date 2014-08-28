@@ -15,3 +15,6 @@
 * Отправка e-mail
     * MessageUI: http://stackoverflow.com/a/1513433/295029
     * или тоже через URI mailto:
+* Форум LizaAlert
+    * с форумом сложнее. Он реализован на движке phpBB. SDK для работы с ним не было и не предвидится.
+    * можно попробовать использовать их API https://wiki.phpbb.com/REST_API
