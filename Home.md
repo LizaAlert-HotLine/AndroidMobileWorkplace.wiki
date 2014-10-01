@@ -18,7 +18,7 @@
 
 Идет [первый этап](https://github.com/LizaAlert-HotLine/AndroidMobileWorkplace/milestones/Этап%201%20-%20%20технологический%20прототип).
 
-Задачи разные. Например, есть:
+Задачи разные. Например, кроме типичных задач для программистов под Андроид, есть:
 - [Задачи для дизайнеров](https://github.com/LizaAlert-HotLine/AndroidMobileWorkplace/labels/design)
 - [Задачи на разработку пользовательских интерфейсов - можно внести свой вклад разработкой скетчей или графических элементов](https://github.com/LizaAlert-HotLine/AndroidMobileWorkplace/labels/UI)
 - [Исследовательские задачи](https://github.com/LizaAlert-HotLine/AndroidMobileWorkplace/labels/research)
